@@ -1,5 +1,5 @@
 TACIT-32
-A Voice-Controlled Smart Home System Using ESP32, ESP RainMaker, Google Assistant & Amazon Alexa
+An IoT-Based Thermal-Aware Home Automation and Climate Insight System Using ESP32 and ESP RainMaker
 ====================================================================================================
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-ESP32-blue.svg)](https://www.espressif.com/)
@@ -7,6 +7,7 @@ A Voice-Controlled Smart Home System Using ESP32, ESP RainMaker, Google Assistan
 [![Framework](https://img.shields.io/badge/Framework-Arduino%20IDE-00979D.svg)](https://www.arduino.cc/)
 [![Cloud](https://img.shields.io/badge/Cloud-ESP%20RainMaker-orange.svg)](https://rainmaker.espressif.com/)
 [![Voice](https://img.shields.io/badge/Voice-Google%20%7C%20Alexa-green.svg)](https://assistant.google.com/)
+
 
 Overview
 --------
