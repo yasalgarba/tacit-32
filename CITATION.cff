@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TACIT-32: An IoT-Based Thermal-Aware Home Automation and Climate Insight System Using ESP32 and ESP RainMaker"
+type: software
+authors:
+  - family-names: "Garba"
+    given-names: "Yasal"
+    affiliation: "Al-Nahrain University, Baghdad, Iraq"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/yasalgarba/TACIT-32"
+keywords: [ESP32, ESP RainMaker, IoT, home automation, heat index, dew point, voice control]
