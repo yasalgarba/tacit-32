@@ -1,4 +1,4 @@
-TACIT-32
+TACIT-32:
 An IoT-Based Voice-Controlled & Thermal-Aware Smart Home Automation System Using ESP32 and ESP RainMaker (Google Assistant & Amazon Alexa)
 ====================================================================================================
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
