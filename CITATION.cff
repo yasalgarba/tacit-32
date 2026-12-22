@@ -8,5 +8,5 @@ authors:
     affiliation: "Al-Nahrain University, Baghdad, Iraq"
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/yasalgarba/tacit-32"
-keywords: [ESP32, ESP RainMaker, IoT, home automation, heat index, dew point]
+repository-code: "https://github.com/yasalgarba/TACIT-32"
+keywords: [ESP32, ESP RainMaker, IoT, home automation, heat index, dew point, voice control]
