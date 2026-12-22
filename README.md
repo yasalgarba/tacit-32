@@ -66,10 +66,8 @@ Getting Started
 See `QUICK_START.md` for a condensed setup guide.
 
 ### Example Voice Commands
-- *"Hey Google, turn on the light."*
-- *"Hey Google, turn off the fan."*
-- *"Alexa, turn on the living room light."*
-- *"Alexa, switch off the bedroom fan."*
+- *"Hey Alexa/Google, turn on/off the red/green light."*
+- *"Hey Alexa/Google, turn on/off the fan."*
 
 Visuals & Documentation
 -----------------------
